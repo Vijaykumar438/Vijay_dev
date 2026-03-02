@@ -29,6 +29,14 @@ export interface Certification {
   year?: string;
   icon: string;
   color: string;
+  credentialId?: string;
+}
+
+export interface CertificationCategory {
+  category: string;
+  icon: string;
+  color: string;
+  certs: Certification[];
 }
 
 export interface Education {

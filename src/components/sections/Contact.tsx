@@ -33,7 +33,7 @@ const socialLinks = [
   {
     name: "LinkedIn",
     icon: Linkedin,
-    url: "https://linkedin.com/in/vijayseethala",
+    url: "https://linkedin.com/in/vijay-kumar-50ab32205",
     color: "hover:text-blue-500",
   },
   {
