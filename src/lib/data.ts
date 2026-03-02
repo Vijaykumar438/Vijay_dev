@@ -1,0 +1,381 @@
+import type {
+  PersonalInfo,
+  Experience,
+  SkillCategory,
+  Certification,
+  Education,
+  NavItem,
+  Project,
+} from "@/types";
+
+export const navItems: NavItem[] = [
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
+  { label: "Experience", href: "#experience" },
+  { label: "Certifications", href: "#certifications" },
+  { label: "Projects", href: "#projects" },
+  { label: "Education", href: "#education" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const personalInfo: PersonalInfo = {
+  name: "Vijay",
+  fullName: "Vijay Kumar Seethala",
+  title: "Software Engineer",
+  email: "vijayseethala438@gmail.com",
+  phone: "+91 8985221344",
+  location: "Bengaluru, Karnataka, India",
+  bio: "Dynamic Software Engineer with 5+ years of experience across industrial automation, domain testing, and AI-focused development. Progressed from hands-on system testing and PLC/SCADA integration to advanced C++ programming and AI solutions. ISTQB Certified AI Tester with strong proficiency in Python, Power BI, Azure DevOps, and AI-based testing strategies. Skilled in designing scalable systems, optimizing test frameworks, and integrating intelligent technologies to improve product quality and delivery. Passionate about applying modern programming practices and AI tools to drive innovation and efficiency in software engineering.",
+  titles: [
+    "Software Engineer",
+    "C++ & AI Developer",
+    "Domain Test Professional",
+    "Automation Engineer",
+    "ISTQB Certified Tester",
+  ],
+  stats: [
+    { label: "Years Experience", value: "5+" },
+    { label: "Companies", value: "3" },
+    { label: "Projects Delivered", value: "10+" },
+    { label: "Certifications", value: "8+" },
+  ],
+  passions: [
+    { icon: "Gamepad2", label: "Gaming", description: "Avid gamer — love competitive & story-driven games" },
+    { icon: "Code2", label: "Side Projects", description: "Building AI tools, automation scripts & web apps" },
+    { icon: "Pen", label: "Writing Quotes", description: "Penning down thoughts, life quotes & reflections" },
+    { icon: "Badminton", label: "Badminton", description: "Staying active on the court whenever possible" },
+  ],
+};
+
+export const experiences: Experience[] = [
+  {
+    id: "siemens-swe",
+    company: "Siemens Technologies & Services Pvt Ltd",
+    role: "Software Engineer",
+    duration: "May 2025 — Present",
+    location: "Electronic City, Bengaluru",
+    website: "https://www.siemens.com",
+    description:
+      "Transitioned into a C++ and AI development role, contributing to the design and implementation of intelligent features and automation tools at one of the world's leading engineering companies.",
+    responsibilities: [
+      "Developing intelligent software solutions using C++ and AI technologies, focusing on performance, scalability, and real-world applicability",
+      "Working with OpenAI APIs and large language models (LLMs) for prompt engineering, model integration, and intelligent feature development",
+      "Contributing to SieChat, an internal AI-powered assistant, enhancing team productivity and knowledge access",
+      "Implementing synthetic test case generation using AI techniques to improve test coverage and reduce manual effort",
+      "Collaborating with cross-functional teams to bridge testing insights with development, driving innovation in product quality",
+    ],
+    highlights: [
+      "Contributed to SieChat — an internal AI-powered assistant for team productivity",
+      "Working on synthetic test case generation using AI/ML techniques",
+      "Bridging gap between testing insights and development innovation",
+    ],
+    technologies: [
+      "C++",
+      "Python",
+      "OpenAI API",
+      "Claude API",
+      "LLMs",
+      "RAG",
+      "Azure",
+      "LM Studio",
+      "FAISS",
+    ],
+  },
+  {
+    id: "siemens-dtp",
+    company: "Siemens Technologies & Services Pvt Ltd",
+    role: "Domain Test Professional",
+    duration: "Sep 2022 — Apr 2025",
+    location: "Electronic City, Bengaluru",
+    website: "https://www.siemens.com",
+    description:
+      "Led PCS 7 system testing for Siemens' advanced process control platform, ensuring high reliability and performance across industrial automation solutions.",
+    responsibilities: [
+      "Led PCS 7 system testing ensuring high reliability and performance across industrial automation solutions",
+      "Actively involved in all phases of software testing lifecycle — test case design, peer reviews, execution, and partial automation",
+      "Utilized Power BI for data analysis and reporting, enabling data-driven insights into test coverage and defect trends",
+      "Logged and tracked defects using Azure DevOps, contributing to improved product stability",
+      "Owned and tested modules: CFC, SFC, SFV, Mapper, PH, IEAPO, Basic Diagnostics, PDM, OS",
+      "Worked with Siemens hardware including CPUs (410-5H) and Distributed I/Os (ET200SPHA, SP, ISP, CFU)",
+    ],
+    highlights: [
+      "Delivery Excellence Award — FY 2023–2024 for consistent quality contributions",
+      "Voluntarily owned Pharma vertical, organizing domain-specific events and proposing tailored testing solutions",
+      "Introduced innovative testing techniques, significantly reducing testing efforts and accelerating delivery timelines",
+      "Strong exploratory testing — identified high volume of critical issues, appreciated by leadership",
+    ],
+    technologies: [
+      "PCS 7",
+      "Power BI",
+      "Azure DevOps",
+      "Profibus DP/PA",
+      "Profinet",
+      "HART",
+      "Siemens AS410",
+      "ET200SP",
+    ],
+  },
+  {
+    id: "wondersys",
+    company: "Wondersys Automation Pvt Ltd",
+    role: "Projects Engineer",
+    duration: "Mar 2022 — Sep 2022",
+    location: "Kundalahalli Gate, Bengaluru",
+    website: "https://www.wondersysautomation.com",
+    description:
+      "Managed automation projects, programmed PLCs, and designed SCADA/HMI systems at an authorized Wonderware distributor and market leader in real-time operations management software.",
+    responsibilities: [
+      "Planned and allocated manpower and resources across multiple automation projects and maintenance tasks",
+      "Customized PLC programs by developing custom Function Blocks (FBs) for individual client sites",
+      "Programmed and maintained Schneider Electric M340 & M580 controllers including interlock modifications",
+      "Designed and implemented SCADA and HMI screens with on-site troubleshooting support",
+    ],
+    highlights: [
+      "Successfully led and completed the 150 MLD BWSSB (Bangalore Water Supply) project ahead of schedule",
+      "Took full responsibility for overall plant operations, fostering efficient teamwork",
+    ],
+    technologies: [
+      "Schneider M340",
+      "Schneider M580",
+      "SCADA",
+      "HMI",
+      "Wonderware",
+      "PLC Programming",
+    ],
+  },
+  {
+    id: "polmon",
+    company: "Polmon Instruments Pvt Ltd",
+    role: "Automation Engineer",
+    duration: "Aug 2020 — Feb 2022",
+    location: "Kukatpally, Hyderabad",
+    website: "https://www.polmon.com",
+    description:
+      "Conducted PLC panel testing, developed automation solutions, and executed site commissioning for pharma industries as part of a Schneider integrator company.",
+    responsibilities: [
+      "Conducted testing of PLC panels and developed automation solutions using PLC, SCADA, and HMI platforms",
+      "Executed site commissioning and project implementation, maintaining strong customer relationships",
+      "Created and reviewed key documentation: URS, FDS, IQ, and OQ",
+      "Provided on-site support and troubleshooting, resolving technical issues and ensuring smooth operation",
+      "Managed automation projects in pharma: Solvent Dispensing, Solvent Recovery, Reactor Automation, Wastewater Management",
+    ],
+    highlights: [
+      "Implemented 3 key projects with positive customer feedback",
+      "Full-cycle automation project delivery from documentation to commissioning",
+    ],
+    technologies: [
+      "PLC",
+      "SCADA",
+      "HMI",
+      "Schneider Electric",
+      "Siemens PCS7",
+      "Profibus",
+      "HART",
+      "P&ID",
+    ],
+  },
+];
+
+export const skillCategories: SkillCategory[] = [
+  {
+    title: "AI & Development",
+    icon: "Brain",
+    color: "from-blue-500 to-violet-500",
+    skills: [
+      { name: "C++" },
+      { name: "Python" },
+      { name: "OpenAI API" },
+      { name: "Claude API" },
+      { name: "LLMs & RAG" },
+      { name: "Agentic AI" },
+      { name: "Prompt Engineering" },
+      { name: "LM Studio" },
+      { name: "Ollama" },
+      { name: "FAISS" },
+      { name: "Pinecone" },
+      { name: "ML Workflows" },
+    ],
+  },
+  {
+    title: "Testing & QA",
+    icon: "Shield",
+    color: "from-emerald-500 to-teal-500",
+    skills: [
+      { name: "PCS 7 Testing" },
+      { name: "System Testing" },
+      { name: "Exploratory Testing" },
+      { name: "Test Planning" },
+      { name: "Bug Tracking" },
+      { name: "Azure DevOps" },
+      { name: "Power BI" },
+      { name: "ISTQB Foundation" },
+      { name: "ISTQB AI Testing" },
+      { name: "Test Automation" },
+      { name: "Synthetic Test Gen" },
+    ],
+  },
+  {
+    title: "Industrial Automation",
+    icon: "Cpu",
+    color: "from-orange-500 to-red-500",
+    skills: [
+      { name: "PLC Programming" },
+      { name: "SCADA" },
+      { name: "HMI Design" },
+      { name: "DCS" },
+      { name: "VFD" },
+      { name: "Siemens S1200/S1500" },
+      { name: "Siemens AS410" },
+      { name: "Schneider M340/M580" },
+      { name: "Profibus DP/PA" },
+      { name: "Profinet" },
+      { name: "HART Protocol" },
+      { name: "P&ID" },
+    ],
+  },
+  {
+    title: "Tools & Platforms",
+    icon: "Wrench",
+    color: "from-cyan-500 to-blue-500",
+    skills: [
+      { name: "Microsoft Azure" },
+      { name: "AWS Cloud" },
+      { name: "Google Cloud" },
+      { name: "Git & GitHub" },
+      { name: "VS Code" },
+      { name: "Next.js" },
+      { name: "TypeScript" },
+      { name: "React" },
+      { name: "Tailwind CSS" },
+      { name: "Docker" },
+      { name: "Linux" },
+    ],
+  },
+];
+
+export const certifications: Certification[] = [
+  {
+    title: "ISTQB Certified Test Engineer",
+    issuer: "Foundation Level & AI Testing",
+    icon: "Award",
+    color: "from-blue-500 to-cyan-500",
+  },
+  {
+    title: "Delivery Excellence Award",
+    issuer: "Siemens — FY 2023–2024",
+    year: "2024",
+    icon: "Trophy",
+    color: "from-amber-500 to-orange-500",
+  },
+  {
+    title: "Industrial Automation Certification",
+    issuer: "SITRAIN — PLC, SCADA, HMI, PCS7",
+    icon: "Cpu",
+    color: "from-emerald-500 to-teal-500",
+  },
+  {
+    title: "Prathibha Award 2017",
+    issuer: "Hon. Chief Minister of Andhra Pradesh",
+    year: "2017",
+    icon: "Medal",
+    color: "from-violet-500 to-purple-500",
+  },
+  {
+    title: "AWS & Cloud Certifications",
+    issuer: "AWS, OMRON, KROHNE, AVEVA, Schneider",
+    icon: "Cloud",
+    color: "from-sky-500 to-blue-500",
+  },
+  {
+    title: "IBM Data Science & Cloud",
+    issuer: "Coursera — IBM, AWS, Google Cloud",
+    icon: "GraduationCap",
+    color: "from-rose-500 to-pink-500",
+  },
+];
+
+export const education: Education[] = [
+  {
+    institution: "Bapatla Engineering College",
+    degree: "B.Tech",
+    field: "Electronics & Instrumentation Engineering (EIE)",
+    duration: "2017 — 2020",
+    score: "92%",
+    scoreLabel: "Percentage",
+  },
+  {
+    institution: "SMVM Polytechnic College",
+    degree: "Diploma",
+    field: "Applied Electronics & Instrumentation (AIE)",
+    duration: "2014 — 2017",
+    score: "88%",
+    scoreLabel: "Percentage",
+  },
+  {
+    institution: "Z.P.H.S Boys High School",
+    degree: "SSC",
+    field: "Secondary School Certificate",
+    duration: "2013 — 2014",
+    score: "8.3",
+    scoreLabel: "CGPA",
+  },
+];
+
+export const projects: Project[] = [
+  {
+    title: "AI-Powered Portfolio Website",
+    description:
+      "This very website — built with Next.js 15, Tailwind CSS, Framer Motion, and deployed on Vercel. Features dual theme, particle effects, and scroll animations.",
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    icon: "Globe",
+    color: "from-blue-500 to-cyan-500",
+    link: "https://github.com/Vijaykumar438/portfi",
+    status: "completed",
+  },
+  {
+    title: "SieChat — AI Assistant",
+    description:
+      "Contributed to an internal AI-powered assistant at Siemens using OpenAI APIs and RAG pipelines to enhance team productivity and knowledge access.",
+    techStack: ["Python", "OpenAI API", "RAG", "FAISS", "Azure"],
+    icon: "Bot",
+    color: "from-violet-500 to-purple-500",
+    status: "completed",
+  },
+  {
+    title: "Synthetic Test Case Generator",
+    description:
+      "AI-driven tool that generates synthetic test cases using LLMs to improve test coverage and reduce manual effort in test design workflows.",
+    techStack: ["Python", "LLMs", "Claude API", "Prompt Engineering"],
+    icon: "FlaskConical",
+    color: "from-emerald-500 to-teal-500",
+    status: "in-progress",
+  },
+  {
+    title: "Local LLM Playground",
+    description:
+      "Private AI deployment environment using LM Studio and Ollama for offline model evaluation, experimentation, and prompt testing.",
+    techStack: ["LM Studio", "Ollama", "Python", "FAISS", "Pinecone"],
+    icon: "Cpu",
+    color: "from-orange-500 to-red-500",
+    status: "in-progress",
+  },
+  {
+    title: "150 MLD BWSSB Automation",
+    description:
+      "Led the complete automation of the Bangalore Water Supply & Sewerage Board project — PLC programming, SCADA design, and commissioning ahead of schedule.",
+    techStack: ["Schneider M580", "SCADA", "HMI", "PLC", "Wonderware"],
+    icon: "Droplets",
+    color: "from-sky-500 to-blue-500",
+    status: "completed",
+  },
+  {
+    title: "Pharma Automation Suite",
+    description:
+      "Automation solutions for pharma industries including Solvent Dispensing, Solvent Recovery, Reactor Automation, and Wastewater Management systems.",
+    techStack: ["Siemens PCS7", "Schneider M340", "SCADA", "HMI", "P&ID"],
+    icon: "Factory",
+    color: "from-rose-500 to-pink-500",
+    status: "completed",
+  },
+];
